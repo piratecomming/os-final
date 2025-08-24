@@ -92,3 +92,4 @@ Run `make` to create disk image and kernel image, run `make qemu` to start qemu 
 * `/tools` Tools used in the compiling process
 # PanicOS
 # PanicOS
+# os-final
